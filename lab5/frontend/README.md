@@ -21,3 +21,22 @@ UseState- it will return two state
 2. function
 The function can be used to update the variable value.
 It is a function that is available in react and it takes default value of variable.
+
+## useState()
+It is a function of react package that will manage page state.State means update on page(html) of any thing like button click, validation error, variable value change etc.
+It returns two things-
+- A variable 
+- A function 
+example -
+ `const[isLogin,setLogin]=useState(false);`
+
+`const [count,setCount]=useState(0)`
+
+`const[products,setProducts]=useState([])`
+`const[error,setError]=useState;`
+`const[loading,setLoading]=useState(false)`
+
+- app->productList->product
+
+## useEffect
+It is a function in react package that will automatically execute some codes after page load. It also contains a dependency array that will tell how many times use effect will execute, if it is blank then it executes only once 

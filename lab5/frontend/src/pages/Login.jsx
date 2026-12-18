@@ -9,7 +9,7 @@ const Login = ({setLogin}) => {
     <h1>Login Page</h1>
     <input type="text" name="" id='' placeholder='enter  username' />
     <br />
-    <input type="text" name="" id='' placeholder='enter  username' />
+    <input type="text" name="" id='' placeholder='enter  password' />
     <button>Login</button>
     </>
   );
